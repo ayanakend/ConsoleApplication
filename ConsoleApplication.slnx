@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ConsoleApplication/ConsoleApplication.vcxproj" Id="15c5bdbf-ee86-456a-9985-7281ecc05b55" />
+</Solution>
